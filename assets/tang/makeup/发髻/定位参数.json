@@ -21,7 +21,13 @@
       "x": 0,
       "y": 0,
       "width": 1199,
-      "height": 1312
+      "height": 1312,
+      "source_scale": 1.072,
+      "source_translation": [
+        -50,
+        -11
+      ],
+      "baked_into_export": true
     },
     "惊鸿髻": {
       "x": 0,
