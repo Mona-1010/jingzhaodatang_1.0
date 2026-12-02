@@ -15,7 +15,13 @@ export const hairPlacement = {
     "x": 0,
     "y": 0,
     "width": 1199,
-    "height": 1312
+    "height": 1312,
+    "source_scale": 1.072,
+    "source_translation": [
+      -50,
+      -11
+    ],
+    "baked_into_export": true
   },
   "惊鸿髻": {
     "x": 0,
@@ -334,9 +340,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 梳背01": {
-    "x": 623,
-    "y": 244,
-    "scale": 1,
+    "x": 617.856,
+    "y": 250.568,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -344,9 +350,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 梳背02": {
-    "x": 618,
-    "y": 256,
-    "scale": 1,
+    "x": 612.496,
+    "y": 263.432,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -354,9 +360,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 步摇01": {
-    "x": 382,
-    "y": 299,
-    "scale": 1,
+    "x": 359.504,
+    "y": 309.528,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 26,
@@ -364,9 +370,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 步摇02": {
-    "x": 474,
-    "y": 303,
-    "scale": 1,
+    "x": 458.128,
+    "y": 313.816,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 49,
@@ -374,9 +380,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪花01": {
-    "x": 612,
-    "y": 229,
-    "scale": 0.569,
+    "x": 606.064,
+    "y": 234.488,
+    "scale": 0.609968,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -384,9 +390,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪花02": {
-    "x": 620,
-    "y": 228,
-    "scale": 0.685,
+    "x": 614.64,
+    "y": 233.416,
+    "scale": 0.73432,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -394,9 +400,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪花03": {
-    "x": 617,
-    "y": 223,
-    "scale": 0.659,
+    "x": 611.424,
+    "y": 228.056,
+    "scale": 0.706448,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -404,9 +410,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪花04": {
-    "x": 615,
-    "y": 216,
-    "scale": 0.75,
+    "x": 609.28,
+    "y": 220.552,
+    "scale": 0.804,
     "rotation": 0,
     "opacity": 100,
     "crop": 0,
@@ -414,9 +420,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗01": {
-    "x": 470,
-    "y": 271,
-    "scale": 1,
+    "x": 453.84,
+    "y": 279.512,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 52,
@@ -424,9 +430,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗02": {
-    "x": 490,
-    "y": 249,
-    "scale": 1,
+    "x": 475.28,
+    "y": 255.928,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 52,
@@ -434,9 +440,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗03": {
-    "x": 507,
-    "y": 272,
-    "scale": 1,
+    "x": 493.504,
+    "y": 280.584,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 58,
@@ -444,9 +450,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗04": {
-    "x": 479,
-    "y": 273,
-    "scale": 1,
+    "x": 463.488,
+    "y": 281.656,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 56,
@@ -454,9 +460,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗05": {
-    "x": 537,
-    "y": 262,
-    "scale": 1,
+    "x": 525.664,
+    "y": 269.864,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 63,
@@ -464,9 +470,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 簪钗06": {
-    "x": 471,
-    "y": 251,
-    "scale": 1,
+    "x": 454.912,
+    "y": 258.072,
+    "scale": 1.072,
     "rotation": 0,
     "opacity": 100,
     "crop": 47,
@@ -1094,9 +1100,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 玉簪": {
-    "x": 403,
-    "y": 316,
-    "scale": 0.27,
+    "x": 382.016,
+    "y": 327.752,
+    "scale": 0.28944,
     "rotation": -12,
     "opacity": 100,
     "crop": 45,
@@ -1104,9 +1110,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 玉背角篦·正插": {
-    "x": 623,
-    "y": 282,
-    "scale": 0.22,
+    "x": 617.856,
+    "y": 291.304,
+    "scale": 0.23584,
     "rotation": 0,
     "opacity": 100,
     "crop": 43,
@@ -1114,9 +1120,9 @@ export const accessoryPlacement = {
     "hide": false
   },
   "双鬟望仙髻 / 玉背角篦·倒插": {
-    "x": 619,
-    "y": 339,
-    "scale": 0.22,
+    "x": 613.568,
+    "y": 352.408,
+    "scale": 0.23584,
     "rotation": 180,
     "opacity": 100,
     "crop": 40,
